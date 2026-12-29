@@ -62,7 +62,7 @@
 
 | Resource | Description |
 | :--- | :--- |
-| [**trafficmaster-backend**](https://github.com/TrafficMaster-Team/trafficmaster-backend) | Async FastAPI & PostgreSQL backend powering spaced-repetition decks, review queues, scheduling, and progress tracking. |
+| [**trafficmaster&#8209;backend**](https://github.com/TrafficMaster-Team/trafficmaster-backend) | Async FastAPI & PostgreSQL backend powering spaced-repetition decks, review queues, scheduling, and progress tracking. |
 | [**API Documentation**](https://trafficmaster-team.github.io/trafficmaster-backend/) | Architecture overview, data models, REST endpoints, local setup, and testing guides. |
 | [**Telegram**](https://t.me/traffic_master_team) | Team updates and support channel. |
 
