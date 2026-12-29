@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.webp">
-  <img src="./assets/hero-light.webp" alt="TrafficMaster — Learn smarter. Drive confidently." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png">
+  <img src="./assets/hero-light.png" alt="TrafficMaster — Learn smarter. Drive confidently." width="100%">
 </picture>
 
 <br>
@@ -14,9 +14,9 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/showcase-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/showcase-light.webp">
-  <img src="./assets/showcase-light.webp" alt="TrafficMaster iOS preview showing weak topic insights, guided learning path, and weekly streak achievements." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/showcase-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/showcase-light.png">
+  <img src="./assets/showcase-light.png" alt="TrafficMaster iOS preview showing weak topic insights, guided learning path, and weekly streak achievements." width="100%">
 </picture>
 
 <br>
@@ -25,32 +25,32 @@
   <tr>
     <td width="50%" valign="top">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/illustrations/feat-adaptive-dark.webp">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/illustrations/feat-adaptive-light.webp">
-        <img src="./assets/illustrations/feat-adaptive-light.webp" alt="Learn at your own pace — Spaced repetition review queues" width="100%">
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/illustrations/feat-adaptive-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/illustrations/feat-adaptive-light.png">
+        <img src="./assets/illustrations/feat-adaptive-light.png" alt="Learn at your own pace — Spaced repetition review queues" width="100%">
       </picture>
     </td>
     <td width="50%" valign="top">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/illustrations/feat-tutor-dark.webp">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/illustrations/feat-tutor-light.webp">
-        <img src="./assets/illustrations/feat-tutor-light.webp" alt="Understand every mistake — Guided explanations and hints" width="100%">
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/illustrations/feat-tutor-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/illustrations/feat-tutor-light.png">
+        <img src="./assets/illustrations/feat-tutor-light.png" alt="Understand every mistake — Guided explanations and hints" width="100%">
       </picture>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/illustrations/feat-progress-dark.webp">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/illustrations/feat-progress-light.webp">
-        <img src="./assets/illustrations/feat-progress-light.webp" alt="Spot weak topics early — Progress analytics and activity heatmap" width="100%">
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/illustrations/feat-progress-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/illustrations/feat-progress-light.png">
+        <img src="./assets/illustrations/feat-progress-light.png" alt="Spot weak topics early — Progress analytics and activity heatmap" width="100%">
       </picture>
     </td>
     <td width="50%" valign="top">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/illustrations/feat-habit-dark.webp">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/illustrations/feat-habit-light.webp">
-        <img src="./assets/illustrations/feat-habit-light.webp" alt="Build a steady habit — Daily practice, streaks, and milestones" width="100%">
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/illustrations/feat-habit-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/illustrations/feat-habit-light.png">
+        <img src="./assets/illustrations/feat-habit-light.png" alt="Build a steady habit — Daily practice, streaks, and milestones" width="100%">
       </picture>
     </td>
   </tr>
